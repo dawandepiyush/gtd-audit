@@ -27,13 +27,13 @@ The 5 principles covered:
 ## Installation
 
 ### Option A — Download the `.skill` file
-1. Download `gtd-audit.skill` from the [latest release](../../releases/latest)
+1. Download `gtd-audit.skill` from the [latest release](https://github.com/dawandepiyush/gtd-audit/releases/latest)
 2. In Claude, go to **Settings → Skills → Install from file**
 3. Select the downloaded file
 
 ### Option B — Clone the repo
 ```bash
-git clone https://github.com/your-username/gtd-audit.git
+git clone https://github.com/dawandepiyush/gtd-audit.git
 ```
 Then point Claude at the `gtd-audit/` folder in your Skills settings.
 
